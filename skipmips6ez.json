@@ -1,0 +1,1730 @@
+[
+    {
+        "name": "DFFlagDebugPerformanceControlEnableMemoryOverrideImGui",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagAvatarChatServiceUserPermissionsAudioEligible",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagAvatarChatServiceUserPermissionsAudioOptIn",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagAcceleratorUpdateOnPropsAndValueTimeChange",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagRccLoadSoundLengthTelemetryEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagBrowserTrackerIdTelemetryEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagGraphicsQualityUsageTelemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagReportAssetRequestV1Telemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagTextureQualityOverrideEnabled",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagVoxelizerDisableTerrainSIMD",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagFacialAnimationStreaming2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagReplicateCreateToPlayer",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagRakNetUseSlidingWindow4",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagDebugPauseVoxelizer",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagRakNetEnablePoll",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagUseVisBugChecks",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagDisableDPIScale",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagDebugPerfMode",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagPredictedOOM",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFIntClientLightingTechnologyChangedTelemetryHundredthsPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetApplicationFeedbackScaleUpFactorHundredthPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntReportRecordingDeviceInfoRateHundredthsPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetApplicationFeedbackScaleUpThresholdPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRaknetBandwidthInfluxHundredthsPercentageV2",
+        "value": "10000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntJoinDataItemEstimatedCompressionRatioHundreths",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetClockDriftAdjustmentPerPingMillisecond",
+        "value": "100",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntReportOutputDeviceInfoRateHundredthsPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntGameNetCompressionLodByteBudgetThresholdPct",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntMaxReceiveToDeserializeLatencyMilliseconds",
+        "value": "10",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTrackCountryRegionAPIHundredthsPercent",
+        "value": "10000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntClusterEstimatedCompressionRatioHundredths",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntMegaReplicatorNetworkQualityProcessorUnit",
+        "value": "10",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntClientNetworkInfluxHundredthsPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntClientPacketHealthyAllocationPercent",
+        "value": "20",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntAnimationLodFacsVisibilityDenominator",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntNetworkInProcessLimitGameplayMsClient",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntInitialAccelerationLatencyMultTenths",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntCSGLevelOfDetailSwitchingDistanceL34",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRaknetBandwidthPingSendEveryXSeconds",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntCSGLevelOfDetailSwitchingDistanceL12",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntCSGLevelOfDetailSwitchingDistanceL23",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntHttpCurlConnectionCacheSize",
+        "value": "134217728",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntNetworkQualityResponderMaxWaitTime",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntMaxProcessPacketsStepsPerCyclic",
+        "value": "5000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTimestepArbiterThresholdCFLThou",
+        "value": "300",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntMaxProcessPacketsStepsAccumulated",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntCSGLevelOfDetailSwitchingDistance",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntClientPacketExcessMicroseconds",
+        "value": "1000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTouchSenderMaxBandwidthBpsScaling",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntWaitOnUpdateNetworkLoopEndedMS",
+        "value": "100",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntUserIdPlayerNameCacheSize",
+        "value": "33554432",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntCrashUploadToBacktracePercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntMaxProcessPacketsJobScaling",
+        "value": "10000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntLargePacketQueueSizeCutoffMB",
+        "value": "1000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetNakResendDelayRttPercent",
+        "value": "50",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntBatchThumbnailResultsSizeCap",
+        "value": "200",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntNetworkSchemaCompressionRatio",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntVoiceChatVolumeThousandths",
+        "value": "6000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTargetTimeDelayFacctorTenths",
+        "value": "10",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntNetworkQualityResponderUnit",
+        "value": "10",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntDebugFRMQualityLevelOverride",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntWaitOnRecvFromLoopEndedMS",
+        "value": "100",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntAnimationLodFacsDistanceMin",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntAnimationLodFacsDistanceMax",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetNakResendDelayMsMax",
+        "value": "100",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntStartupTracingInfluxRollout",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTextureCompositorActiveJobs",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntCodecMaxOutgoingFrames",
+        "value": "10000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntMaxDataPacketPerSend",
+        "value": "100000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntCodecMaxIncomingPackets",
+        "value": "100",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetMtuValue2InBytes",
+        "value": "1240",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetMtuValue1InBytes",
+        "value": "1280",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetMtuValue3InBytes",
+        "value": "1200",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntJoinDataCompressionLevel",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntCanHideGuiGroupId",
+        "value": "32380007",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntMaxAcceptableUpdateDelay",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetResendRttMultiple",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntClusterCompressionLevel",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntBufferCompressionLevel",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntClientPacketMaxDelayMs",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetNakResendDelayMs",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetSelectTimeoutMs",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntConnectionMTUSize",
+        "value": "900",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntS2PhysicsSenderRate",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntPredictedOOMPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntMaxFrameBufferSize",
+        "value": "4",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntDataSenderRate",
+        "value": "19380",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntRakNetLoopMs",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFStringAnalyticsNS1BeaconConfig",
+        "value": "https://opt-out.roblox.com/",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "DFStringCrashUploadToBacktraceWindowsPlayerToken",
+        "value": "null",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "DFStringCrashUploadToBacktraceMacPlayerToken",
+        "value": "null",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "DFStringCrashUploadToBacktraceBaseUrl",
+        "value": "null",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "DFStringLightstepHTTPTransportUrlHost",
+        "value": "null",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "DFStringAltHttpPointsReporterUrl",
+        "value": "null",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "DFStringHttpPointsReporterUrl",
+        "value": "null",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "DFStringRobloxAnalyticsURL",
+        "value": "null",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "DFStringTelemetryV2Url",
+        "value": "null",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "DFStringLightstepToken",
+        "value": "null",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingServiceUniverseSettingsEnableAudio",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingServiceUniverseSettingsEnableVideo",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingServiceUserSettingsOptInVideo",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingServiceUserSettingsOptInAudio",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingServiceUniverseSettingsMock",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingServiceUseServerThrottling",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingServiceUserSettingsCache",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingServiceUserSettingsMock",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagGraphicsGLEnableSuperHQShadersExclusion",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingUseEnableFlags2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagLocServicePerformanceAnalyticsEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagUserCameraControlLastInputTypeUpdate",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagGraphicsGLEnableHQShadersExclusion",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagHandleAltEnterFullscreenManually",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationRecordingInStudio",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagLuaAppLegacyInputSettingRefactor",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagUserPreventOldBubbleChatOverlap",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagEnableBubbleChatFromChatService",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagDebugRenderEnableUgcTintMask",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagDebugGraphicsPreferD3D11FL10",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingRcc",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagEnableZstdForClientSettings",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagAnimationClipMemCacheEnabled",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagTM2SkipMipsForUnstreamable2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagGraphicsCheckComputeSupport",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderDebugCheckThreading2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagGraphicsEnableD3D10Compute",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagPreloadTextureItemsOption4",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderGpuTextureCompressor",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagHighlightOutlinesOnMobile",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagDebugCheckRenderThreading",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagDebugLightGridShowChunks",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagDebugGraphicsPreferD3D11",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagDebugForceChatDisabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagEnableCameraByDefault",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagEnableQuickGameLaunch",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFastGPULightCulling3",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagDebugDisplayFPS",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagDebugGraphics",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FIntInterpolationAwareTargetTimeLerpHundredth",
+        "value": "100",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntMsecBetweenTextureMemoryUsageArrayRefresh",
+        "value": "512",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntEmotesAnimationsPerPlayerCacheSize",
+        "value": "16777216",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntMeshContentProviderForceCacheSize",
+        "value": "268435456",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntHSRClusterSymmetryDistancePercent",
+        "value": "10000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRakNetDatagramMessageIdArrayLength",
+        "value": "1024",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntSmoothMouseSpringFrequencyTenths",
+        "value": "100",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntGrassMovementReducedMotionFactor",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntUITextureMaxRenderTextureSize",
+        "value": "1000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRakNetResendBufferArrayLength",
+        "value": "128",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntActivatedCountTimerMSKeyboard",
+        "value": "300",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfSchedulers",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfSemaphores",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfConditions",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntDebugTextRenderingMaxDistance",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfLatches",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfThreads",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntActivatedCountTimerMSMouse",
+        "value": "300",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfMutexes",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRenderForceVideoMemorySize",
+        "value": "800",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntTaskSchedulerAutoThreadLimit",
+        "value": "8",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntDebugTextureManagerSkipMips",
+        "value": "6",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntInterpolationMaxDelayMSec",
+        "value": "100",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRenderLocalLightUpdatesMax",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRenderLocalLightUpdatesMin",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntTerrainOTAMaxTextureSize",
+        "value": "10",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRenderLocalLightFadeInMs",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntDefaultMeshCacheSizeMB",
+        "value": "256",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntCameraMaxZoomDistance",
+        "value": "1000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntReportDeviceInfoRollout",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntTaskSchedulerThreadMin",
+        "value": "4",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRobloxGuiBlurIntensity",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntDebugForceMSAASamples",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntTerrainArraySliceSize",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntFRMMaxGrassDistance",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntFRMMinGrassDistance",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRenderShadowmapBias",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntLmsClientRollout2",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntFontSizePadding",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntDefaultJitterN",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntCLI20390_2",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FStringPartTexturePackTable2022",
+        "value": "{\"foil\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[200,200,200,255]},\"asphalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[115,115,118,234]},\"basalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[130,130,128,238]},\"concrete\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[175,175,173,255]},\"crackedlava\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[60,62,65,156]},\"diamondplate\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[170,170,170,255]},\"fabric\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[175,175,175,255]},\"glacier\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[195,210,215,243]},\"glass\":{\"ids\":[\"rbxassetid://9873284556\",\"rbxassetid://9438453972\"],\"color\":[254,254,254,7]},\"granite\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[160,155,150,255]},\"ground\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[135,130,120,240]},\"ice\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[205,220,230,248]},\"limestone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[215,210,200,250]},\"metal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[185,185,185,255]},\"mud\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[140,135,135,252]},\"pavement\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[165,165,168,236]},\"pebble\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[165,164,160,234]},\"plastic\":{\"ids\":[\"\",\"rbxassetid://0\"],\"color\":[255,255,255,255]},\"corrodedmetal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[165,135,120,180]},\"salt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[225,225,225,255]},\"sand\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[200,195,180,240]},\"sandstone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[205,190,180,246]},\"snow\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[225,230,230,255]}}",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "FStringPartTexturePackTablePre2022",
+        "value": "{\"foil\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[200,200,200,255]},\"concrete\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[175,175,175,255]},\"diamondplate\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[155,155,155,255]},\"fabric\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[105,104,102,244]},\"glass\":{\"ids\":[\"rbxassetid://7547304948\",\"rbxassetid://7546645118\"],\"color\":[254,254,254,7]},\"granite\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[113,113,113,255]},\"ice\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[210,225,235,255]},\"metal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[175,175,175,255]},\"pebble\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[170,170,170,255]},\"corrodedmetal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[150,115,95,200]},\"sand\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[195,190,175,255]},\"asphalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[115,115,115,234]},\"basalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[135,135,134,238]},\"crackedlava\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[70,74,76,156]},\"glacier\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[195,210,215,243]},\"ground\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[114,114,112,240]},\"limestone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[205,204,200,250]},\"mud\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[125,120,120,252]},\"pavement\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[142,142,144,236]},\"salt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[210,210,211,255]},\"sandstone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[174,171,169,246]},\"snow\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[218,218,218,255]}}",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "FLogNetwork",
+        "value": "7",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FStringErrorUploadToBacktraceBaseUrl",
+        "value": "https://opt-out.roblox.com/",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "FStringTerrainMaterialTablePre2022",
+        "value": "",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "FStringTerrainMaterialTable2022",
+        "value": "",
+        "type": "string",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTextureQualityOverride",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTaskSchedulerTargetFps",
+        "value": "29383",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FFlagGameBasicSettingsFramerateCap5",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagTaskSchedulerLimitTargetFpsTo2402",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DebugDrawEnable",
+        "value": "true",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "VoiceMetricsDataEnabled3",
+        "value": "true",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "VoiceMetricsDebugDrawEnabled4",
+        "value": "true",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagDebugSimAdaptiveEnable60HzHumanoids",
+        "value": "true",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFFlagSimAdaptiveEnable60HzParts",
+        "value": "true",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTimestepArbiterBoundingBoxIntersectionThresholdThou1",
+        "value": "900",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTimestepArbiterBoundingBoxIntersectionThresholdThou2",
+        "value": "900",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTimestepArbiterConditionNumberThresholdThou",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTimestepArbiterHumanoidLinearVelThreshold",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTimestepArbiterHumanoidTurningVelThreshold",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTimestepArbiterVelocityCriteriaThresholdFourDt",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntTimestepArbiterVelocityCriteriaThresholdTwoDt",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DebugSimForceAdaptiveTimeStepping",
+        "value": "true",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "SimTimestepMultiplierDebounceCount",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TimestepArbiterAccelerationModelFactorThou",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TimestepArbiterAngAccelerationThresholdThou",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TimestepArbiterCharacteristicLengthThou",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TimestepArbiterOmegaThou",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntReplicatorAnimationTrackLimitPerAnimator",
+        "value": "-1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "RenderWaterTransparencyNonSHQ3",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "RenderConstantFogAtLowQL3",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "RenderConstantFogAtLowQLQLCutoff",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "BloomFrmCutoff",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DebugDontDeformMaterials",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "EnableFRMDrawDistanceScalePercent",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FRMDrawDistanceScalePercent",
+        "value": "3000",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "DFIntDebugDynamicRenderKiloPixels",
+        "value": "600",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRenderPostFxBasePixelCount",
+        "value": "1",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FFlagGraphicsDX11TurnOffFutureLighting3",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFutureIsBrightPhase3Vulkan",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderEnvMapPBR",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagDecalEmissiveEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderColorCorrectionLUT",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderColorCorrectionLUT3D",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagDebugRenderTerrainShadow",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FIntSSAOMipLevels",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FFlagClouds",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFRMDisableCloudsAtLowQL",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagGraphicsLQMMinQlOverrideEnabled2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFRMUseGlobalParticleCountBudget",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagFRMUseParticleCountBudget",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FIntFRMGlobalParticleBudgetMaxLerp",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntFRMGlobalParticleBudgetMinLerp",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntFRMParticleBudgetMaxLerp",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntFRMParticleBudgetMinLerp",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntFRMParticleTargetMaxLerp",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntFRMParticleTargetMinLerp",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntParticleScalabilityMinMultNearHundredths",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntParticleScalabilityMinMultMidHundredths",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntParticleScalabilityMinMultFarHundredths",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderParticleDetailTexture",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderParticleWarpTexture",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderParticleAlphaErosion",
+        "value": "False",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderParticleForceLegacy",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderParticlesCapNonVisibleEmission",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "DFIntDebugFRMOptionalMSAALevelOverride",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRenderGrassDensityMin",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRenderGrassDensityMax",
+        "value": "0",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntFRMFinalDistanceMaxStuds",
+        "value": "300",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntDebugAdditionalNumberOfMipsToSkipForNonAlbedoTextures",
+        "value": "4",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntRenderTextureMipBias",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FIntTextureCompositorLowResFactor",
+        "value": "4",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FFlagPerformanceControlLowPowerTextureQualityEnabled",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "FIntPerformanceControlLowPowerTextureQualityPercent",
+        "value": "25",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "FFlagRenderWaterDemoteSHQ",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2AlternateIdealCalcFixOrtho",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2BinaryStreaming",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2DeferImageProcessingWithoutContext",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2DropContentProviderOfClosedDataModel",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2EndRenderOnlyWithContext",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2EnvUseBaselineDesktop",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2EnvUseCompressedDesktop",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2FixCopyLowMipsFromFallback",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2FixDegenerateOBBDivByZero",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2FixLoadedCountUnderflowEvict",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2FixMipMatrix",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2FixOrthoTextureResolutionScale",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2FixSlimStudsPerTile",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2FullResDecalPreview",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2FullResPropsetPreview",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2GuardDanglingContentProvider",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2MarkShadowTextures",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2MoreAccurateBeamDistExtra",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2RemoveInstancePointer",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2TextureAssetRemapping2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TextureManager2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TextureManager2DisableBudgetControl",
+        "value": "True",
+        "type": "bool",
+        "enabled": true
+    },
+    {
+        "name": "TM2EnvMapMaxMips",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TM2NotSupportedSemanticMask",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TM2NotSupportedUserMask",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TM2ShadowMapMaxMips",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TM2SkipMarkPassMask",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TM2SkipMarkViewMask",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TM2SupportedUserMask",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TM2TerrainFeedbackMaxMips",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TM2UIImportanceBias",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TM2ViewportFrameMaxMips",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TextureManager2Priority",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TextureManager2ReduceMipsWatch",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    },
+    {
+        "name": "TextureManager2Residency",
+        "value": "3",
+        "type": "int",
+        "enabled": true
+    }
+]
