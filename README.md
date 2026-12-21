@@ -1,2 +1,0 @@
-# Fast-flags-
-My flags
